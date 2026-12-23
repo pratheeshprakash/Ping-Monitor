@@ -1,0 +1,19 @@
+# Rust / Tauri build artifacts
+/src-tauri/target/
+/target/
+*.pdb
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs & local env
+*.log
+.env
+.env.*
+
+# Agent map
+.agent-map/
